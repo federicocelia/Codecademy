@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML tags cheatsheet</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>HTML Tags Cheatsheet</h1>
+      <p>A quick reference guide</p>
+    </header>
+    <nav id="main-menu">
+        
+
+      <ul>
+        <li><a href="#document-metadata">Document Metadata</a></li>
+        <li><a href="#sectioning-content">Sectioning Content</a></li>
+        <li><a href="#text-content">Text Content</a></li>
+        <li><a href="#inline-text">Inline Text Semantics</a></li>
+        <li><a href="#image-multimedia">Image and Multimedia</a></li>
+        <li><a href="#embedded-content">Embedded Content</a></li>
+        <li>
+          <a href="#scripting-webcomponents">Scripting & Web Components</a>
+        </li>
+        <li><a href="#table-content">Table Content</a></li>
+        <li><a href="#forms">Forms</a></li>
+        <li><a href="#interactive-elements">Interactive Elements</a></li>
+      </ul>
+      
+    </nav>
+<button id="menu-toggle" aria-label="Toggle menu">☰</button>
+    <main>
+      <section>
+        <table>
+          <caption>
+            Common HTML Tags, click on the tag if you want to open the relative
+            page link
+          </caption>
+
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Tag</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td
+                rowspan="8"
+                scope="rowgroup"
+                id="document-metadata"
+                class="rowTitle"
+              >
+                🧱 Document Metadata
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/html"
+                  target="_blank"
+                >
+                  &lt;html&gt;
+                </a>
+              </td>
+              <td>Root element that wraps the entire HTML document.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head"
+                  target="_blank"
+                >
+                  &lt;head&gt;
+                </a>
+              </td>
+              <td>Contains metadata, links, scripts, and styles.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title"
+                  target="_blank"
+                >
+                  &lt;title&gt;
+                </a>
+              </td>
+              <td>Sets the title of the document (shown in browser tab).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base"
+                  target="_blank"
+                >
+                  &lt;base&gt;
+                </a>
+              </td>
+              <td>Specifies the base URL for relative links.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link"
+                  target="_blank"
+                >
+                  &lt;link&gt;
+                </a>
+              </td>
+              <td>Links external resources like CSS files.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta"
+                  target="_blank"
+                >
+                  &lt;meta&gt;
+                </a>
+              </td>
+              <td>Provides metadata like charset, author, or viewport.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/style"
+                  target="_blank"
+                >
+                  &lt;style&gt;
+                </a>
+              </td>
+              <td>Embeds internal CSS styles.</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="10"
+                scope="rowgroup"
+                id="sectioning-content"
+                class="rowTitle"
+              >
+                📦 Sectioning Content
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body"
+                  target="_blank"
+                >
+                  &lt;body&gt;
+                </a>
+              </td>
+              <td>Contains all visible content of the page.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header"
+                  target="_blank"
+                >
+                  &lt;header&gt;
+                </a>
+              </td>
+              <td>Defines introductory content or navigation links.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav"
+                  target="_blank"
+                >
+                  &lt;nav&gt;
+                </a>
+              </td>
+              <td>Declares a section of navigation links.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main"
+                  target="_blank"
+                >
+                  &lt;main&gt;
+                </a>
+              </td>
+              <td>Represents the dominant content of the document.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section"
+                  target="_blank"
+                >
+                  &lt;section&gt;
+                </a>
+              </td>
+              <td>Groups related content into thematic sections.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article"
+                  target="_blank"
+                >
+                  &lt;article&gt;
+                </a>
+              </td>
+              <td>Represents self-contained content like blog posts.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside"
+                  target="_blank"
+                >
+                  &lt;aside&gt;
+                </a>
+              </td>
+              <td>Contains tangential or sidebar content.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer"
+                  target="_blank"
+                >
+                  &lt;footer&gt;
+                </a>
+              </td>
+              <td>Defines footer content for a section or page.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address"
+                  target="_blank"
+                >
+                  &lt;address&gt;
+                </a>
+              </td>
+              <td>Provides contact information for the author.</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="15"
+                scope="rowgroup"
+                id="text-content"
+                class="rowTitle"
+              >
+                📝 Text Content
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
+                  target="_blank"
+                >
+                  &lt;h1&gt;–&lt;h6&gt;
+                </a>
+              </td>
+              <td>Headings from most to least important.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p"
+                  target="_blank"
+                  >&lt;p&gt;</a
+                >
+              </td>
+              <td>Paragraph of text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr"
+                  target="_blank"
+                  >&lt;hr&gt;</a
+                >
+              </td>
+              <td>Horizontal rule (thematic break).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre"
+                  target="_blank"
+                  >&lt;pre&gt;</a
+                >
+              </td>
+              <td>Preformatted text with preserved whitespace.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote"
+                  target="_blank"
+                  >&lt;blockquote&gt;</a
+                >
+              </td>
+              <td>Quoted block of text from another source.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol"
+                  target="_blank"
+                  >&lt;ol&gt;</a
+                >
+              </td>
+              <td>Ordered (numbered) list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul"
+                  target="_blank"
+                  >&lt;ul&gt;</a
+                >
+              </td>
+              <td>Unordered (bulleted) list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li"
+                  target="_blank"
+                  >&lt;li&gt;</a
+                >
+              </td>
+              <td>List item in &lt;ol&gt; or &lt;ul&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl"
+                  target="_blank"
+                  >&lt;dl&gt;</a
+                >
+              </td>
+              <td>Description list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dt"
+                  target="_blank"
+                  >&lt;dt&gt;</a
+                >
+              </td>
+              <td>Term in a description list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dd"
+                  target="_blank"
+                  >&lt;dd&gt;</a
+                >
+              </td>
+              <td>Description of the term.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure"
+                  target="_blank"
+                  >&lt;figure&gt;</a
+                >
+              </td>
+              <td>Groups media with a caption.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption"
+                  target="_blank"
+                  >&lt;figcaption&gt;</a
+                >
+              </td>
+              <td>Caption for a &lt;figure&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div"
+                  target="_blank"
+                  >&lt;div&gt;</a
+                >
+              </td>
+              <td>Generic container for grouping content.</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="30"
+                scope="rowgroup"
+                id="inline-text"
+                class="rowTitle"
+              >
+                ✍️ Inline Text Semantics
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a"
+                  target="_blank"
+                  >&lt;a&gt;</a
+                >
+              </td>
+              <td>Creates a hyperlink.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em"
+                  target="_blank"
+                  >&lt;em&gt;</a
+                >
+              </td>
+              <td>Emphasizes text (usually italic).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong"
+                  target="_blank"
+                  >&lt;strong&gt;</a
+                >
+              </td>
+              <td>Strong importance (usually bold).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/small"
+                  target="_blank"
+                  >&lt;small&gt;</a
+                >
+              </td>
+              <td>Smaller text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/s"
+                  target="_blank"
+                  >&lt;s&gt;</a
+                >
+              </td>
+              <td>Strikethrough text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/cite"
+                  target="_blank"
+                  >&lt;cite&gt;</a
+                >
+              </td>
+              <td>Cites a creative work.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/q"
+                  target="_blank"
+                  >&lt;q&gt;</a
+                >
+              </td>
+              <td>Inline quotation.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dfn"
+                  target="_blank"
+                  >&lt;dfn&gt;</a
+                >
+              </td>
+              <td>Defines a term.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr"
+                  target="_blank"
+                  >&lt;abbr&gt;</a
+                >
+              </td>
+              <td>Abbreviation or acronym.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ruby"
+                  target="_blank"
+                  >&lt;ruby&gt;</a
+                >
+              </td>
+              <td>Ruby annotation (for East Asian typography).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rt"
+                  target="_blank"
+                  >&lt;rt&gt;</a
+                >
+              </td>
+              <td>Pronunciation guide for &lt;ruby&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rp"
+                  target="_blank"
+                  >&lt;rp&gt;</a
+                >
+              </td>
+              <td>Fallback for browsers not supporting &lt;ruby&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/data"
+                  target="_blank"
+                  >&lt;data&gt;</a
+                >
+              </td>
+              <td>Links content to machine-readable data.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time"
+                  target="_blank"
+                  >&lt;time&gt;</a
+                >
+              </td>
+              <td>Represents a time or date.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code"
+                  target="_blank"
+                  >&lt;code&gt;</a
+                >
+              </td>
+              <td>Inline code snippet.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/var"
+                  target="_blank"
+                  >&lt;var&gt;</a
+                >
+              </td>
+              <td>Variable in programming or math.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/samp"
+                  target="_blank"
+                  >&lt;samp&gt;</a
+                >
+              </td>
+              <td>Sample output from a program.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd"
+                  target="_blank"
+                  >&lt;kbd&gt;</a
+                >
+              </td>
+              <td>User input (keyboard).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/sub"
+                  target="_blank"
+                  >&lt;sub&gt;</a
+                >
+              </td>
+              <td>Subscript text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/sup"
+                  target="_blank"
+                  >&lt;sup&gt;</a
+                >
+              </td>
+              <td>Superscript text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i"
+                  target="_blank"
+                  >&lt;i&gt;</a
+                >
+              </td>
+              <td>Italic text (for alternate voice or mood).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b"
+                  target="_blank"
+                  >&lt;b&gt;</a
+                >
+              </td>
+              <td>Bold text (without semantic importance).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/u"
+                  target="_blank"
+                  >&lt;u&gt;</a
+                >
+              </td>
+              <td>Underlined text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark"
+                  target="_blank"
+                  >&lt;mark&gt;</a
+                >
+              </td>
+              <td>Highlighted text.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdi"
+                  target="_blank"
+                  >&lt;bdi&gt;</a
+                >
+              </td>
+              <td>Isolates text for bidirectional formatting.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdo"
+                  target="_blank"
+                  >&lt;bdo&gt;</a
+                >
+              </td>
+              <td>Overrides text direction.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span"
+                  target="_blank"
+                  >&lt;span&gt;</a
+                >
+              </td>
+              <td>Generic inline container.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br"
+                  target="_blank"
+                  >&lt;br&gt;</a
+                >
+              </td>
+              <td>Line break.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/wbr"
+                  target="_blank"
+                  >&lt;wbr&gt;</a
+                >
+              </td>
+              <td>Optional line break opportunity.</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="10"
+                scope="rowgroup"
+                id="image-multimedia"
+                class="rowTitle"
+              >
+                🖼️ Image & Multimedia
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img"
+                  target="_blank"
+                  >&lt;img&gt;</a
+                >
+              </td>
+              <td>Embeds an image.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/map"
+                  target="_blank"
+                  >&lt;map&gt;</a
+                >
+              </td>
+              <td>Defines an image map.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/area"
+                  target="_blank"
+                  >&lt;area&gt;</a
+                >
+              </td>
+              <td>Clickable area inside an image map.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture"
+                  target="_blank"
+                  >&lt;picture&gt;</a
+                >
+              </td>
+              <td>Container for multiple image sources.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas"
+                  target="_blank"
+                  >&lt;canvas&gt;</a
+                >
+              </td>
+              <td>Draw graphics via scripting (e.g., JavaScript).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/svg"
+                  target="_blank"
+                  >&lt;svg&gt;</a
+                >
+              </td>
+              <td>Scalable Vector Graphics container.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio"
+                  target="_blank"
+                  >&lt;audio&gt;</a
+                >
+              </td>
+              <td>Embeds audio content.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video"
+                  target="_blank"
+                  >&lt;video&gt;</a
+                >
+              </td>
+              <td>Embeds video content.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track"
+                  target="_blank"
+                  >&lt;track&gt;</a
+                >
+              </td>
+              <td>Provides text tracks for media (e.g., subtitles).</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="6"
+                scope="rowgroup"
+                id="embedded-content"
+                class="rowTitle"
+              >
+                🧩 Embedded Content
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe"
+                  target="_blank"
+                  >&lt;iframe&gt;</a
+                >
+              </td>
+              <td>Embeds another HTML page.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/embed"
+                  target="_blank"
+                  >&lt;embed&gt;</a
+                >
+              </td>
+              <td>Embeds external content (e.g., plugin).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object"
+                  target="_blank"
+                  >&lt;object&gt;</a
+                >
+              </td>
+              <td>Embeds multimedia or applications.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/param"
+                  target="_blank"
+                  >&lt;param&gt;</a
+                >
+              </td>
+              <td>Parameters for &lt;object&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source"
+                  target="_blank"
+                  >&lt;source&gt;</a
+                >
+              </td>
+              <td>
+                Specifies media source for &lt;audio&gt; or &lt;video&gt;.
+              </td>
+            </tr>
+            <tr>
+              <td
+                rowspan="5"
+                scope="rowgroup"
+                id="scripting-webcomponents"
+                class="rowTitle"
+              >
+                ⚙️ Scripting & Web Components
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script"
+                  target="_blank"
+                  >&lt;script&gt;</a
+                >
+              </td>
+              <td>Embeds or references JavaScript.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript"
+                  target="_blank"
+                  >&lt;noscript&gt;</a
+                >
+              </td>
+              <td>Fallback for browsers without JavaScript.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template"
+                  target="_blank"
+                  >&lt;template&gt;</a
+                >
+              </td>
+              <td>Holds client-side content not rendered when page loads.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/slot"
+                  target="_blank"
+                  >&lt;slot&gt;</a
+                >
+              </td>
+              <td>Placeholder for web components (insertion point).</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="11"
+                scope="rowgroup"
+                id="table-content"
+                class="rowTitle"
+              >
+                📊 Table Content
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table"
+                  target="_blank"
+                  >&lt;table&gt;</a
+                >
+              </td>
+              <td>Creates a table.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/caption"
+                  target="_blank"
+                  >&lt;caption&gt;</a
+                >
+              </td>
+              <td>Table caption.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/thead"
+                  target="_blank"
+                  >&lt;thead&gt;</a
+                >
+              </td>
+              <td>Groups header rows.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tbody"
+                  target="_blank"
+                  >&lt;tbody&gt;</a
+                >
+              </td>
+              <td>Groups body rows.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tfoot"
+                  target="_blank"
+                  >&lt;tfoot&gt;</a
+                >
+              </td>
+              <td>Groups footer rows.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr"
+                  target="_blank"
+                  >&lt;tr&gt;</a
+                >
+              </td>
+              <td>Table row.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td"
+                  target="_blank"
+                  >&lt;td&gt;</a
+                >
+              </td>
+              <td>Table cell (data).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th"
+                  target="_blank"
+                  >&lt;th&gt;</a
+                >
+              </td>
+              <td>Table cell (header).</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/col"
+                  target="_blank"
+                  >&lt;col&gt;</a
+                >
+              </td>
+              <td>Defines column properties.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/colgroup"
+                  target="_blank"
+                  >&lt;colgroup&gt;</a
+                >
+              </td>
+              <td>Groups columns for styling.</td>
+            </tr>
+            <tr>
+              <td rowspan="15" scope="rowgroup" id="forms" class="rowTitle">
+                📋 Forms
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+                  target="_blank"
+                  >&lt;form&gt;</a
+                >
+              </td>
+              <td>Collects user input.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label"
+                  target="_blank"
+                  >&lt;label&gt;</a
+                >
+              </td>
+              <td>Label for form control.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input"
+                  target="_blank"
+                  >&lt;input&gt;</a
+                >
+              </td>
+              <td>Input field.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button"
+                  target="_blank"
+                  >&lt;button&gt;</a
+                >
+              </td>
+              <td>Clickable button.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select"
+                  target="_blank"
+                  >&lt;select&gt;</a
+                >
+              </td>
+              <td>Drop-down list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist"
+                  target="_blank"
+                  >&lt;datalist&gt;</a
+                >
+              </td>
+              <td>Predefined options for &lt;input&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/optgroup"
+                  target="_blank"
+                  >&lt;optgroup&gt;</a
+                >
+              </td>
+              <td>Groups options in a &lt;select&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option"
+                  target="_blank"
+                  >&lt;option&gt;</a
+                >
+              </td>
+              <td>Option in a list.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/textarea"
+                  target="_blank"
+                  >&lt;textarea&gt;</a
+                >
+              </td>
+              <td>Multi-line text input.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/output"
+                  target="_blank"
+                  >&lt;output&gt;</a
+                >
+              </td>
+              <td>Displays result of a calculation.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress"
+                  target="_blank"
+                  >&lt;progress&gt;</a
+                >
+              </td>
+              <td>Progress bar.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter"
+                  target="_blank"
+                  >&lt;meter&gt;</a
+                >
+              </td>
+              <td>Scalar measurement within a known range.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset"
+                  target="_blank"
+                  >&lt;fieldset&gt;</a
+                >
+              </td>
+              <td>Groups related form controls.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/legend"
+                  target="_blank"
+                  >&lt;legend&gt;</a
+                >
+              </td>
+              <td>Caption for &lt;fieldset&gt;.</td>
+            </tr>
+            <tr>
+              <td
+                rowspan="4"
+                scope="rowgroup"
+                id="interactive-elements"
+                class="rowTitle"
+              >
+                🧠 Interactive Elements
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"
+                  target="_blank"
+                  >&lt;details&gt;</a
+                >
+              </td>
+              <td>Disclosure widget for additional info.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/summary"
+                  target="_blank"
+                  >&lt;summary&gt;</a
+                >
+              </td>
+              <td>Summary for &lt;details&gt;.</td>
+            </tr>
+
+            <tr>
+              <td>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog"
+                  target="_blank"
+                  >&lt;dialog&gt;</a
+                >
+              </td>
+              <td>Dialog box or popup window.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>WebDevFedeCelia © 2025</p>
+    </footer>
+    <script src="menu-sidebar.js"></script>
+
+  </body>
+</html>
